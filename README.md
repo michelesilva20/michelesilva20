@@ -1,133 +1,88 @@
-# Michele Andrade
-
-**Software Engineer · Backend & Full-Stack**<br>
-Engineering with logic. Creating with imagination.
-
-[LinkedIn](https://www.linkedin.com/in/michele-andrade-dev/) · [Portfolio](https://micheleandrade.dev/) · [Main quests](#02--main-quests)
-
 <p align="center">
-  <img src="assets/hero/minimal-console.webp" alt="A small muted violet code symbol and two fine lines on a quiet dark background." width="640" />
+  <img src="assets/quest/banner.svg" alt="Banner em pixel art: Michele Andrade, Engenheira de Software Backend. Uma personagem de cabelo azul e violeta corre por uma cidade à noite e pula sobre um bug." width="100%" />
 </p>
 
-**MICHELE.DEV // BUILD QUEST**<br>
-Java · Spring Boot · TypeScript · Node.js · AI-assisted development
+<p align="center">
+  <a href="https://www.linkedin.com/in/michele-andrade-dev/">LinkedIn</a> ·
+  <a href="https://micheleandrade.dev/">Portfólio</a> ·
+  <a href="#quests">Quests</a> ·
+  <a href="#inventario">Inventário</a> ·
+  <a href="#english">English</a>
+</p>
+
+## Player 1
+
+Sou engenheira de software com trajetória em tecnologia desde 2021. Minha experiência profissional é em backend com **TypeScript, Node.js e NestJS**: APIs REST, integrações corporativas (ERP, rastreamento veicular e telemetria), filas e processamento assíncrono, PostgreSQL e AWS, além de aplicações web e mobile com React e React Native.
+
+Fora do trabalho, aprofundo **Java e Spring Boot** em projetos autorais, com foco em arquitetura, segurança, persistência e testes automatizados.
+
+**Busco vagas de backend 100% remotas**, no Brasil ou em empresas internacionais que contratem residentes no Brasil.
+
+<img src="assets/quest/divider.svg" alt="" width="100%" />
+
+<a id="inventario"></a>
+
+## Inventário
+
+<img src="assets/quest/inventory.svg" alt="Inventário de tecnologias. Equipado, em produção: Node.js, NestJS, TypeScript, React, React Native, PostgreSQL, Redis e BullMQ, AWS e OpenAI API. Em projetos: Java 21 e 25, Spring Boot, Spring Security, JPA e Flyway, Keycloak e OIDC, Testcontainers, Playwright, Docker Compose e ArchUnit." width="100%" />
+
+<img src="assets/quest/divider.svg" alt="" width="100%" />
+
+<a id="quests"></a>
+
+## Quests
+
+Os três projetos oficiais. Dois deles têm repositório privado.
+
+<img src="assets/quest/quests.svg" alt="Projetos oficiais. Quest 01, BRASEA: SaaS multi-tenant para food service em Java 25 e Spring Boot, repositório privado. Quest 02, Nivva: app de finanças pessoais com API em Java 21 e Spring Boot, repositório público. Quest 03, Unrender: plataforma de e-commerce autoral, repositório privado." width="100%" />
+
+- **BRASEA** é privado. A versão pública anterior, com a fundação do backend em Java 25 e Spring Boot 4, está em [sabli](https://github.com/michelesilva20/sabli).
+- **Nivva**: [ver o repositório](https://github.com/michelesilva20/nivva), com README, decisões de arquitetura (ADRs) e CI.
+- **Unrender** é privado por ser a base do meu e-commerce.
+
+### Side quests (repositórios públicos)
+
+| Repositório | O que é | Stack |
+|---|---|---|
+| [sabli](https://github.com/michelesilva20/sabli) | Versão pública anterior do BRASEA: SaaS para restaurantes e pizzarias | Java 25 · Spring Boot 4 · PostgreSQL · React |
+| [Nexum-Tower](https://github.com/michelesilva20/Nexum-Tower) | Plataforma de logística multi-tenant com RBAC/ABAC, auditoria e CI | NestJS · Next.js · PostgreSQL · Prisma |
+| [eduvy](https://github.com/michelesilva20/eduvy) | Plataforma de aprendizagem multi-tenant: cursos, matrículas e avaliações | Next.js · NestJS · PostgreSQL · BullMQ |
+
+## Como uso IA
+
+Uso IA como ferramenta de engenharia: requisitos, implementação, depuração, revisão, testes e documentação. As decisões técnicas, a revisão crítica, a segurança e a validação são minhas.
+
+<img src="assets/quest/divider.svg" alt="" width="100%" />
+
+<p align="center">
+  <img src="assets/quest/continue.svg" alt="Tela de continue de arcade: Continue? com contagem regressiva e a mensagem Insert coin, vamos construir algo juntos." width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/michele-andrade-dev/"><b>LinkedIn</b></a> ·
+  <a href="https://micheleandrade.dev/"><b>Portfólio</b></a> ·
+  <a href="https://github.com/michelesilva20?tab=repositories"><b>Repositórios públicos</b></a>
+</p>
+
+<a id="english"></a>
 
 <details>
-<summary>Play the start-screen animation · optional motion</summary>
+<summary><b>English version</b></summary>
 
-![A small original violet companion floats gently inside a portal beneath a quiet star field.](assets/animations/start-screen.gif)
+### Player 1
 
-Four-second loop, without rapid flashes. The page stays still while this panel is closed. The companion is an original concept study, **not the established Nina design**.
+Software engineer working in tech since 2021. My professional experience is backend with **TypeScript, Node.js and NestJS**: REST APIs, enterprise integrations (ERP, vehicle tracking and telemetry), queues and asynchronous processing, PostgreSQL and AWS, plus web and mobile apps with React and React Native.
 
-</details>
+Outside of work I am deepening **Java and Spring Boot** through original projects, focused on architecture, security, persistence and automated testing.
 
-## 01 / Player profile
+I am looking for 100% remote backend roles, in Brazil or at international companies that hire residents of Brazil. English is in progress.
 
-<img align="right" src="assets/characters/engineer-crest.svg" alt="Original violet console crest with code brackets." width="80" />
+### Quests
 
-I build web and mobile applications, REST APIs, integrations and business systems. My professional experience centers on **TypeScript, Node.js, NestJS, React, React Native and PostgreSQL**, with AWS and Docker.
+- **BRASEA** (private repository): multi-tenant SaaS for food service, built with Java 25 and Spring Boot. The earlier public version of its backend foundation is [sabli](https://github.com/michelesilva20/sabli).
+- **Nivva** ([repository](https://github.com/michelesilva20/nivva)): personal finance app with a Java 21 and Spring Boot API, PostgreSQL and React Native. CI runs 83 Java tests and 134 mobile tests.
+- **Unrender** (private repository): original e-commerce platform, kept private because it is the basis of my own business.
 
-I am deepening my practice with **Java and Spring Boot**, focusing on domain modeling, backend architecture, security, persistence and automated testing.
-
-**Based in Brazil.** Open to opportunities in Brazil, international remote work and European relocation, especially Portugal and Spain.
-
-## 02 / Main quests
-
-*Original conceptual emblems below; these are not product screenshots. All three projects are in development.*
-
-### [Sabli](https://github.com/michelesilva20/sabli) / Restaurant SaaS
-
-<img align="right" src="assets/projects/sabli.svg" alt="Concept emblem: a restaurant serving dome drawn as a violet quest artifact." width="112" />
-
-Restaurant SaaS under development at **Emilabs**. The main branch currently contains a frontend demonstration; **Java/Spring Boot** backend work and integrations are under review in development branches.
-
-[Explore Sabli →](https://github.com/michelesilva20/sabli)
-
-### [Nivva](https://github.com/michelesilva20/nivva) / Personal finance
-
-<img align="right" src="assets/projects/nivva.svg" alt="Concept emblem: a mobile device with a violet path toward a financial goal." width="112" />
-
-A mobile application and Java backend for accounts, income, expenses and goals.
-
-**Java 21 · Spring Boot · PostgreSQL · React Native · Expo · TypeScript**
-
-User-owned data, integer-cent amounts, derived balances, repository adapters and concurrency control for goal contributions. JUnit/Testcontainers and TypeScript tests support the implementation.
-
-**Current scope:** accounts, transactions and goals can use the API; monthly budgets remain on-device. AI insights, Open Finance and cloud deployment are future work.
-
-[Explore Nivva →](https://github.com/michelesilva20/nivva)
-
-### [Nexum Tower](https://github.com/michelesilva20/Nexum-Tower) / Logistics platform
-
-<img align="right" src="assets/projects/nexum.svg" alt="Concept emblem: three logistics towers connected by a violet route." width="112" />
-
-A full-stack platform for multi-tenant administration and logistics master data: branches, customers, locations, drivers, vehicles and routes.
-
-**Next.js · NestJS · TypeScript · PostgreSQL · Prisma**
-
-Tenant and branch access boundaries, RBAC/ABAC, cookie-based authentication, audit records, service tests and CI.
-
-**Current scope:** the operational dashboard uses demonstration data. Shipment/trip execution and product AI are future work; database isolation has deployment validation gates.
-
-[Explore Nexum Tower →](https://github.com/michelesilva20/Nexum-Tower)
-
-<details>
-<summary>Side quests · education, interfaces and product exploration</summary>
-
-**[Eduvy](https://github.com/michelesilva20/eduvy)** — Courses, cohorts, enrollments, progress and assessments. Next.js, NestJS, TypeScript, PostgreSQL, Prisma and Redis/BullMQ; tenant-aware data access, assessment rules, transactional outbox infrastructure, database tests and CI. In development, with no commercial deployment or generative AI functionality claimed.
-
-**[Luméa Beauty](https://github.com/michelesilva20/lumea-beauty)** — Beauty storefront, reusable components and responsive visual design.
-
-**[RotaFlux](https://github.com/michelesilva20/rotaflux)** and **[RedaçãoLab](https://github.com/michelesilva20/redacaolab)** — Logistics and education workflow explorations.
-
-Luméa Beauty, RotaFlux and RedaçãoLab are **frontend prototypes with demonstration data**.
-
-</details>
-
-## 03 / Skill tree
-
-![A violet constellation connects six practice areas: Backend, Web and Mobile, Data and Cloud, Engineering, AI Workflow and Java Focus. It shows categories, not proficiency levels.](assets/skills/constellation.svg)
-
-- **Backend / professional experience:** Node.js, NestJS, TypeScript, REST APIs and integrations.
-- **Java focus / deepening specialization:** Java, Spring Boot, domain modeling and backend architecture.
-- **Web + mobile:** React, React Native, TypeScript and JavaScript.
-- **Data + cloud:** PostgreSQL, SQL, AWS and Docker.
-- **Engineering:** Git, automated testing, API contracts, security, documentation and CI/CD workflows.
-- **AI workflow:** generative AI for requirements, implementation, debugging, review, tests and documentation.
-
-## 04 / AI module
-
-<img align="right" src="assets/decorations/ai-core.svg" alt="Original geometric AI core connected to six small circuit nodes." width="80" />
-
-**AI accelerates the workflow. Engineering judgment stays human.**
-
-Requirements analysis → planning → implementation → debugging → refactoring → testing → code review → documentation.
-
-I use AI as an engineering tool. Technical decisions, critical review, security and validation remain my responsibility.
-
-<details>
-<summary>Development assistance and product AI</summary>
-
-AI assistance during development is distinct from AI inside a product. My private **NINA** project includes a backend OpenAI integration; its code is not publicly available for review. Nivva's intelligent insights remain planned. The NINA software project is separate from the companion concept artwork on this page.
-
-</details>
-
-## 05 / Journey
-
-- **Degree in Systems Analysis and Development** — FATEC Botucatu.
-- **MBA in Data Science, Artificial Intelligence and Analytics** — USP/ESALQ, in progress.
-
-## 06 / Continue the journey
-
-![A quiet violet horizon leads toward a small illuminated portal: the next chapter of the journey.](assets/decorations/next-horizon.svg)
-
-**Let's build something meaningful.**
-
-[LinkedIn](https://www.linkedin.com/in/michele-andrade-dev/) · [Portfolio](https://micheleandrade.dev/) · [Public repositories](https://github.com/michelesilva20?tab=repositories)
-
-<details>
-<summary>Em português</summary>
-
-Sou Software Engineer com experiência em sistemas web e mobile, APIs e integrações, principalmente com TypeScript, Node.js/NestJS e React/React Native. Aprofundo Java e Spring Boot com foco em backend, arquitetura, segurança e testes. Uso IA com revisão e responsabilidade técnica. Sabli e Nivva orientam minha evolução de produto; os projetos públicos acima permitem explorar evidências de código e documentação. Busco oportunidades no Brasil, trabalho remoto internacional e possibilidades de realocação para a Europa.
+[LinkedIn](https://www.linkedin.com/in/michele-andrade-dev/) · [Portfolio](https://micheleandrade.dev/)
 
 </details>
