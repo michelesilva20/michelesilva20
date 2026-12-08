@@ -32,11 +32,11 @@ Fora do trabalho, aprofundo **Java e Spring Boot** em projetos autorais, com foc
 
 ## Quests
 
-Os três projetos oficiais. Dois deles têm repositório privado.
+Os três projetos oficiais. Um deles tem repositório privado.
 
-<img src="assets/quest/quests.svg" alt="Projetos oficiais. Quest 01, BRASEA: SaaS multi-tenant para food service em Java 25 e Spring Boot, repositório privado. Quest 02, Nivva: app de finanças pessoais com API em Java 21 e Spring Boot, repositório público. Quest 03, Unrender: plataforma de e-commerce autoral, repositório privado." width="100%" />
+<img src="assets/quest/quests.svg" alt="Projetos oficiais. Quest 01, BRASEA: SaaS multi-tenant para food service em Java 25 e Spring Boot, repositório público. Quest 02, Nivva: app de finanças pessoais com API em Java 21 e Spring Boot, repositório público. Quest 03, Unrender: plataforma de e-commerce autoral, repositório privado." width="100%" />
 
-- **BRASEA** é privado. A versão pública anterior, com a fundação do backend em Java 25 e Spring Boot 4, está em [sabli](https://github.com/michelesilva20/sabli).
+- **BRASEA**: [ver o repositório](https://github.com/michelesilva20/brasea), SaaS multi-tenant para food service com backend em Java 25 e Spring Boot 4.
 - **Nivva**: [ver o repositório](https://github.com/michelesilva20/nivva), com README, decisões de arquitetura (ADRs) e CI.
 - **Unrender** é privado por ser a base do meu e-commerce.
 
@@ -44,7 +44,6 @@ Os três projetos oficiais. Dois deles têm repositório privado.
 
 | Repositório | O que é | Stack |
 |---|---|---|
-| [sabli](https://github.com/michelesilva20/sabli) | Versão pública anterior do BRASEA: SaaS para restaurantes e pizzarias | Java 25 · Spring Boot 4 · PostgreSQL · React |
 | [Nexum-Tower](https://github.com/michelesilva20/Nexum-Tower) | Plataforma de logística multi-tenant com RBAC/ABAC, auditoria e CI | NestJS · Next.js · PostgreSQL · Prisma |
 | [eduvy](https://github.com/michelesilva20/eduvy) | Plataforma de aprendizagem multi-tenant: cursos, matrículas e avaliações | Next.js · NestJS · PostgreSQL · BullMQ |
 
@@ -79,7 +78,7 @@ I am looking for 100% remote backend roles, in Brazil or at international compan
 
 ### Quests
 
-- **BRASEA** (private repository): multi-tenant SaaS for food service, built with Java 25 and Spring Boot. The earlier public version of its backend foundation is [sabli](https://github.com/michelesilva20/sabli).
+- **BRASEA** ([repository](https://github.com/michelesilva20/brasea)): multi-tenant SaaS for food service, built with Java 25 and Spring Boot.
 - **Nivva** ([repository](https://github.com/michelesilva20/nivva)): personal finance app with a Java 21 and Spring Boot API, PostgreSQL and React Native. CI runs 83 Java tests and 134 mobile tests.
 - **Unrender** (private repository): original e-commerce platform, kept private because it is the basis of my own business.
 
