@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 28" width="960" height="28" role="img" aria-labelledby="t d">
+<title id="t">Divisor</title>
+<desc id="d">Faixa de chão em pixel art com moedas.</desc>
+<style>
+
+text{font-family:PS2P,'Press Start 2P','Courier New',monospace;}
+.sans{font-family:ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;}
+rect,polygon,path{shape-rendering:crispEdges;}
+
+.d{animation:d 6s linear infinite}
+@keyframes d{from{transform:translateX(0)}to{transform:translateX(-64px)}}
+.cb{animation:cb 1.8s ease-in-out infinite}
+@keyframes cb{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none !important;}}
+</style>
+<defs><g id="dt"><rect y="16" width="64" height="4" fill="#34d399"/><rect y="20" width="64" height="8" fill="#2a1d52"/><rect x="30" y="20" width="4" height="8" fill="#3b2a6b"/></g><g id="cn"><g><path fill="#b45309" d="M4 2h4v1h-4zM2 3h2v1h-2zM8 3h2v1h-2zM1 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM10 5h1v1h-1zM0 6h1v1h-1zM5 6h2v1h-2zM11 6h1v1h-1zM0 7h1v1h-1zM4 7h1v1h-1zM7 7h1v1h-1zM11 7h1v1h-1zM0 8h1v1h-1zM4 8h1v1h-1zM7 8h1v1h-1zM11 8h1v1h-1zM0 9h1v1h-1zM5 9h2v1h-2zM11 9h1v1h-1zM1 10h1v1h-1zM10 10h1v1h-1zM1 11h1v1h-1zM10 11h1v1h-1zM2 12h2v1h-2zM8 12h2v1h-2zM4 13h4v1h-4z"/><path fill="#fbbf24" d="M4 3h4v1h-4zM2 4h2v1h-2zM6 4h4v1h-4zM2 5h1v1h-1zM4 5h6v1h-6zM1 6h1v1h-1zM3 6h2v1h-2zM7 6h4v1h-4zM1 7h3v1h-3zM5 7h2v1h-2zM8 7h3v1h-3zM1 8h3v1h-3zM5 8h2v1h-2zM8 8h3v1h-3zM1 9h4v1h-4zM7 9h4v1h-4zM2 10h8v1h-8zM2 11h8v1h-8zM4 12h4v1h-4z"/><path fill="#fde68a" d="M4 4h2v1h-2zM3 5h1v1h-1zM2 6h1v1h-1z"/></g></g></defs><g class="d"><use href="#dt" x="0"/><use href="#dt" x="64"/><use href="#dt" x="128"/><use href="#dt" x="192"/><use href="#dt" x="256"/><use href="#dt" x="320"/><use href="#dt" x="384"/><use href="#dt" x="448"/><use href="#dt" x="512"/><use href="#dt" x="576"/><use href="#dt" x="640"/><use href="#dt" x="704"/><use href="#dt" x="768"/><use href="#dt" x="832"/><use href="#dt" x="896"/><use href="#dt" x="960"/><use href="#dt" x="1024"/><use href="#dt" x="1088"/></g><use class="cb" href="#cn" x="60" style="animation-delay:0.0s"/><use class="cb" href="#cn" x="228" style="animation-delay:0.3s"/><use class="cb" href="#cn" x="396" style="animation-delay:0.6s"/><use class="cb" href="#cn" x="564" style="animation-delay:0.9s"/><use class="cb" href="#cn" x="732" style="animation-delay:1.2s"/><use class="cb" href="#cn" x="900" style="animation-delay:1.5s"/></svg>
